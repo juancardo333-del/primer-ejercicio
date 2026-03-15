@@ -1,0 +1,62 @@
+/* Reseteo básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor Hero con Grid */
+.hero {
+    display: grid;
+    /* Crea dos columnas de igual ancho */
+    grid-template-columns: 1fr 1fr; 
+    gap: 40px;
+    align-items: center; /* Centra el texto verticalmente con la imagen */
+    padding: 60px 10%;
+    min-height: 80vh;
+}
+
+/* Estilos del texto */
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* Estilos del botón */
+.btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* --- CONTROL DEL TAMAÑO DE LA IMAGEN --- */
+.hero-image {
+    display: flex;
+    justify-content: center; /* Centra la imagen en su mitad derecha */
+}
+
+.hero-image img {
+    /* Aquí controlas el tamaño exacto */
+    width: 400px; 
+    
+    /* Importante para que no se deforme */
+    height: auto; 
+    
+    /* Asegura que si la pantalla es muy chica, la imagen no se salga */
+    max-width: 100%; 
+    
+    border-radius: 15px;
+}
